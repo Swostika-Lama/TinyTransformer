@@ -1,0 +1,53 @@
+
+CNN FUNDAMENTALS - UNSEEN TEST RESULTS
+
+Category: basics
+Question: Explain a convolutional neural network.
+Expected: A CNN is a neural network designed to process grid-like data such as images.
+Generated: C htin ponvo ve fureutio cain t fe puts ner a ne fonereionenealuratureormation.
+----------------------------------------------------------------------
+Category: basics
+Question: What is the full form of CNN?
+Expected: CNN stands for Convolutional Neural Network.
+Generated: attinlten psoratur ppoucig s fereapong cteactus fis.
+----------------------------------------------------------------------
+Category: convolution
+Question: How does a filter find patterns?
+Expected: A filter detects patterns such as edges or textures in an image.
+Generated: A nontecsimontimols val is t lns tono itea mo tefimensins ct ctat imala catsforrsesen.
+----------------------------------------------------------------------
+Category: convolution
+Question: What does the movement of a kernel mean?
+Expected: Stride is the number of pixels a filter moves at each step.
+Generated: Soneig thre dag ined p o eare rndimpontelpesinse spomaatimakers.
+----------------------------------------------------------------------
+Category: convolution
+Question: Why add zeros around an image?
+Expected: Padding adds extra pixels around the input image.
+Generated: eval espatiel ine values vid t t t orafonduttepsselur eraltarmals.
+----------------------------------------------------------------------
+Category: pooling
+Question: How does max pooling work?
+Expected: Max pooling selects the largest value from each local region.
+Generated: T recastaididit lronens t t rrod t leinese igeat ionttenva s tstrlera imatmat stride is len.
+----------------------------------------------------------------------
+Category: activation
+Question: What does ReLU return for negative numbers?
+Expected: ReLU returns zero for negative inputs and the input value for positive inputs.
+Generated: CNern tin utioad tior valuteral piles fos.
+----------------------------------------------------------------------
+Category: architecture
+Question: Why convert feature maps into a vector?
+Expected: Flattening prepares features for a fully connected layer.
+Generated: Conties ng then ond tes oraintel ns ty ofter lans.
+----------------------------------------------------------------------
+Category: training
+Question: How does a CNN update its weights?
+Expected: A CNN learns by adjusting its weights to reduce prediction errors.
+Generated: CNNs tuceds a tterns tes tes t ofe mpn iroly ans.
+----------------------------------------------------------------------
+Category: applications
+Question: Give an example of CNN use in medicine.
+Expected: CNNs can help analyze medical images such as X rays.
+Generated: netl p p theaes the t fo corsent nentioned lansiors.
+----------------------------------------------------------------------
