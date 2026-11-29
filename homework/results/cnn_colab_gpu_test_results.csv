@@ -1,0 +1,11 @@
+category,question,expected,generated
+basics,Explain a convolutional neural network.,A CNN is a neural network designed to process grid-like data such as images.,A futininapolies imas to alining ayea ins cedag cats ations a timageaforcatice at acturaby te imale pode ale terkere ata
+basics,What is the full form of CNN?,CNN stands for Convolutional Neural Network.,Th cattion clanticons vioulures preatios ates font fy at ayes.
+convolution,How does a filter find patterns?,A filter detects patterns such as edges or textures in an image.,CNNs cation ton imareplpails ter ed cagictes ay imatecan careration  tardama.
+convolution,What does the movement of a kernel mean?,Stride is the number of pixels a filter moves at each step., lles plutinns atres to ateseahesetut f inat lan d ine.
+convolution,Why add zeros around an image?,Padding adds extra pixels around the input image.,A latwe en fure ar towes t heror ht s ll oneanls.
+pooling,How does max pooling work?,Max pooling selects the largest value from each local region.,DNererng rers inghe there he chat  to lumat atigers pand imaladal atin on n imlathtormatone.
+activation,What does ReLU return for negative numbers?,ReLU returns zero for negative inputs and the input value for positive inputs.,s a at s hethaloro ealed etres l  m lerores.
+architecture,Why convert feature maps into a vector?,Flattening prepares features for a fully connected layer.,s tional aly date ayearnss alo res.
+training,How does a CNN update its weights?,A CNN learns by adjusting its weights to reduce prediction errors.,CNNs cerern foal onars rs rer rnduco es an in ereln itand tiatarean image.
+applications,Give an example of CNN use in medicine.,CNNs can help analyze medical images such as X rays.,etingea alaiged e at et adeseragirata ima.
