@@ -1,0 +1,10 @@
+# Original cloned repository (kept separately)
+Tiny-2.1/
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
